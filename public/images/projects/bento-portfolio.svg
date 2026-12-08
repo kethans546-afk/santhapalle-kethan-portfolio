@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#F7F7F5"/>
+  <rect x="64" y="56" width="1072" height="638" rx="28" fill="#FFFFFF" stroke="#E8E8E4" stroke-width="2"/>
+  <rect x="104" y="108" width="480" height="340" rx="20" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="2"/>
+  <text x="140" y="160" fill="#4F46E5" font-family="monospace" font-size="16" font-weight="700">FULL-STACK ARCHITECTURE</text>
+  <text x="140" y="226" fill="#111111" font-family="sans-serif" font-size="34" font-weight="800">Next.js 15 Bento</text>
+  <text x="140" y="274" fill="#404040" font-family="sans-serif" font-size="22">Prisma ORM + Neon Postgres</text>
+  <text x="140" y="314" fill="#404040" font-family="sans-serif" font-size="22">Zod API + Admin CMS + Resend</text>
+  <rect x="612" y="108" width="230" height="160" rx="20" fill="#F7F7F5" stroke="#E8E8E4" stroke-width="2"/>
+  <text x="642" y="162" fill="#4F46E5" font-family="monospace" font-size="15" font-weight="700">ISR + REVALIDATE</text>
+  <text x="642" y="216" fill="#111111" font-family="sans-serif" font-size="30" font-weight="700">/admin CMS</text>
+  <rect x="866" y="108" width="230" height="160" rx="20" fill="#F7F7F5" stroke="#E8E8E4" stroke-width="2"/>
+  <text x="896" y="162" fill="#10B981" font-family="monospace" font-size="15" font-weight="700">SPAM GUARD</text>
+  <text x="896" y="216" fill="#111111" font-family="sans-serif" font-size="30" font-weight="700">3 req / hr</text>
+  <rect x="612" y="288" width="484" height="160" rx="20" fill="#F7F7F5" stroke="#E8E8E4" stroke-width="2"/>
+  <text x="642" y="344" fill="#6B6B6B" font-family="monospace" font-size="15" font-weight="700">DESIGN TOKENS</text>
+  <text x="642" y="396" fill="#111111" font-family="sans-serif" font-size="26" font-weight="700">Light #F7F7F5 · Dark #0B0B0C · #4F46E5</text>
+  <rect x="104" y="492" width="992" height="162" rx="20" fill="#111111"/>
+  <text x="142" y="554" fill="#FFFFFF" font-family="sans-serif" font-size="34" font-weight="700">Personal Bento Portfolio</text>
+  <text x="142" y="598" fill="#A1A1AA" font-family="monospace" font-size="20">Next.js 15 · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Resend</text>
+</svg>

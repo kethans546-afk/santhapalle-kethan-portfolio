@@ -1,0 +1,94 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ExperienceType {
+  EDUCATION
+  WORK
+  CERT
+}
+
+model Project {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  title        String
+  summary      String
+  description  String   @db.Text
+  problem      String   @db.Text
+  solution     String   @db.Text
+  features     String[]
+  techStack    String[]
+  category     String
+  thumbnailUrl String
+  images       String[]
+  liveUrl      String?
+  githubUrl    String?
+  featured     Boolean  @default(false)
+  order        Int      @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([published, order])
+  @@index([category])
+}
+
+model Skill {
+  id    String @id @default(cuid())
+  name  String
+  group String
+  order Int    @default(0)
+
+  @@unique([name, group])
+  @@index([group, order])
+}
+
+model Experience {
+  id           String         @id @default(cuid())
+  type         ExperienceType
+  title        String
+  organization String
+  startDate    String
+  endDate      String?
+  description  String         @db.Text
+  order        Int            @default(0)
+
+  @@index([order])
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  message   String   @db.Text
+  createdAt DateTime @default(now())
+  ipHash    String
+
+  @@index([ipHash, createdAt])
+}
+
+model Profile {
+  id                String   @id @default("primary")
+  name              String
+  role              String
+  intro             String   @db.Text
+  bio               String   @db.Text
+  location          String
+  email             String
+  githubUrl         String
+  linkedinUrl       String
+  resumeUrl         String
+  photoUrl          String?
+  statusText        String   @default("Open to internships")
+  currentlyLearning String[]
+  degree            String   @default("B.Tech in Electrical & Electronics Engineering")
+  institution       String   @default("SRM Institute of Science and Technology, Tiruchirappalli")
+  graduationYear    String   @default("2029")
+  cgpa              String?
+  updatedAt         DateTime @updatedAt
+}

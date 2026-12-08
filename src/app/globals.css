@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light dark;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #f7f7f5;
+    color: #111111;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .dark body {
+    background-color: #0b0b0c;
+    color: #f4f4f5;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4f46e5;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .bento-tile {
+    @apply rounded-[24px] border border-[#E8E8E4] bg-white p-6 shadow-bento transition-all duration-200 dark:border-[#26262A] dark:bg-[#151517] md:p-8;
+  }
+
+  .bento-tile-interactive {
+    @apply bento-tile hover:-translate-y-[2px] hover:border-[#D4D4CE] hover:shadow-bento-hover dark:hover:border-[#3A3A40];
+  }
+
+  .bento-tile-tint {
+    @apply rounded-[24px] border border-[#E0E7FF] bg-[#EEF2FF] p-6 shadow-bento transition-all duration-200 dark:border-[#312E81]/60 dark:bg-[#1E1B4B]/35 md:p-8;
+  }
+
+  .mono-label {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.08em] text-[#6B6B6B] dark:text-[#A1A1AA];
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#4F46E5] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#4338CA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4F46E5] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#0B0B0C];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-[#E8E8E4] bg-white px-5 py-2.5 text-sm font-semibold text-[#111111] transition-colors hover:border-[#D0D0C8] hover:bg-[#F7F7F5] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4F46E5] focus-visible:ring-offset-2 dark:border-[#26262A] dark:bg-[#151517] dark:text-[#F4F4F5] dark:hover:border-[#3A3A40] dark:hover:bg-[#1E1E22] dark:focus-visible:ring-offset-[#0B0B0C];
+  }
+}
+
+.markdown-content h2,
+.markdown-content h3 {
+  @apply mt-6 mb-2 font-semibold tracking-tight text-[#111111] dark:text-[#F4F4F5];
+}
+.markdown-content h2 {
+  @apply text-xl;
+}
+.markdown-content h3 {
+  @apply text-lg;
+}
+.markdown-content p {
+  @apply mb-4 leading-relaxed text-[#404040] dark:text-[#D4D4D8];
+}
+.markdown-content ul {
+  @apply mb-4 list-disc space-y-2 pl-5 text-[#404040] dark:text-[#D4D4D8];
+}
+.markdown-content strong {
+  @apply font-semibold text-[#111111] dark:text-white;
+}
+.markdown-content code {
+  @apply rounded bg-[#F7F7F5] px-1.5 py-0.5 font-mono text-xs text-[#4F46E5] dark:bg-[#26262A] dark:text-[#A5B4FC];
+}
