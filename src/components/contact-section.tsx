@@ -59,6 +59,14 @@ export function ContactSection({ email, githubUrl, linkedinUrl }: ContactSection
         return;
       }
 
+      if (response.status === 404 || response.status === 405) {
+        setStatus("warning");
+        setFeedback(
+          `This static preview does not include the Node.js contact API. Email directly at ${email}.`
+        );
+        return;
+      }
+
       const firstDetail =
         data.details && typeof data.details === "object"
           ? Object.values(data.details).flat()[0]
